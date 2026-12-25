@@ -1,0 +1,18 @@
+:root {
+  color-scheme: dark;
+  --fundo: #15181c;
+  --painel: #23282f;
+  --borda: #3a424d;
+  --texto: #eef1f4;
+  --suave: #9da7b3;
+  --fita: #ece7d8;
+  --alerta: #ff8f7d;
+  --fonte-titulo: "Barlow Condensed", "Arial Narrow", sans-serif;
+  --fonte-texto: "Barlow", system-ui, sans-serif;
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { min-width: 320px; }
+body { margin: 0; -webkit-tap-highlight-color: transparent; }
+button, input { font: inherit; }
+button { -webkit-appearance: none; appearance: none; }
+:focus-visible { outline: 3px solid #ffd36b; outline-offset: 2px; }

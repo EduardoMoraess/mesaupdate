@@ -1,0 +1,79 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+
+  <meta name="theme-color" content="#10131f">
+  <meta name="description" content="Mesa de som para controlar os efeitos sonoros da apresentação.">
+
+  <title>Mesa de Som | Sonoplastia</title>
+
+  <!-- Fontes -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  >
+
+  <!-- Estilos CSS -->
+  <link rel="stylesheet" href="src/css/variaveis.css">
+  <link rel="stylesheet" href="src/css/style.css">
+
+  <!-- JavaScript -->
+  <script src="src/js/app.js" defer></script>
+</head>
+
+<body>
+
+  <header class="topo">
+    <h1>Mesa de som</h1>
+    <div class="status-geral" role="status">
+      <span class="status-led" aria-hidden="true"></span>
+      <span id="status-geral">Sistema pronto</span>
+    </div>
+  </header>
+
+  <main id="grade" class="mesa" aria-label="Canais por cena"></main>
+
+  <!-- Controles inferiores -->
+  <footer class="dock">
+
+    <div class="dock-inner">
+
+      <label class="volume" for="volume-geral">
+
+        <span class="volume-topo">
+          <span>VOLUME GERAL</span>
+
+          <output id="valor-volume" for="volume-geral">
+            100%
+          </output>
+        </span>
+
+        <input
+          id="volume-geral"
+          type="range"
+          min="0"
+          max="1"
+          step="0.01"
+          value="1"
+        >
+
+      </label>
+
+      <button id="parar-tudo" type="button">
+        <span aria-hidden="true">■</span>
+        Parar tudo
+      </button>
+
+    </div>
+
+  </footer>
+
+</body>
+</html>
